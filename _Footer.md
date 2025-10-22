@@ -1,0 +1,1 @@
+![Footer](https://github.com/amagovpt/territorios-inteligentes/blob/main/Footer_Comunidade%20Territ%C3%B3rios%20Inteligentes.jpg)
