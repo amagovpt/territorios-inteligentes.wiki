@@ -1,0 +1,1 @@
+![Footer Territórios Inteligentes](https://github.com/amagovpt/territorios-inteligentes/blob/main/Rodape_TI_cores.jpg)
