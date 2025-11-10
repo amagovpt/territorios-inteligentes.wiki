@@ -1,3 +1,5 @@
+![Home](https://github.com/amagovpt/territorios-inteligentes/blob/main/Capa_Home.jpg)
+
 **A comunidade de prática dos Territórios Inteligentes** é um espaço colaborativo criado no 
 âmbito da Estratégia Nacional de Territórios Inteligentes (ENTI), com os seguintes propósitos:
 
